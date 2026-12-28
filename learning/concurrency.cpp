@@ -7,7 +7,7 @@
 // - Both workers exit once all the work is done.
 // - main prints the total: 338350.
 
-// My solution: 
+// My solution (compiled correctly without any data race issues): 
 
 #include <iostream>
 #include <thread>
