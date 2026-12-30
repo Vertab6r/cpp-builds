@@ -1,3 +1,11 @@
+  //testing with <chrono> this sort showed:
+  // -sequential: 2864.4 ms 
+  // -parallel 1232.76 ms
+  // -2.32356x speedup
+  // tested 5 times for each sort on one array of 10 million random numbers 
+
+
+
 #include <vector>
 #include <iostream>
 #include <algorithm>
@@ -12,11 +20,7 @@
 #include <ranges>
 #include <condition_variable>
 
-  //testing with <chrono> this sort showed:
-  // -sequential: 2864.4 ms 
-  // -parallel 1232.76 ms
-  // -2.32356x speedup
-  // tested 5 times for each sort on one array of 10 million random numbers 
+
 
 void count_sort(std::vector<unsigned>& values, std::uint64_t place){
 
