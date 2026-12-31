@@ -5,3 +5,5 @@ This folder is basically my work in parallelizing and experimenting with lsd rad
 3. I then expanded that to n threads, based on std::thread::hardware_concurrency() 
 
 Overall was a great way to learn practically applying threading 
+
+At the top of final file READ FOR PERFORMANCE NOTES!!! Two-thread file has performance notes near the bottom. 
