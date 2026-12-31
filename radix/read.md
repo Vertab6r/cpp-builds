@@ -6,4 +6,4 @@ This folder is basically my work in parallelizing and experimenting with lsd rad
 
 Overall was a great way to learn practically applying threading 
 
-**At the top of final file READ FOR PERFORMANCE NOTES!!! Two-thread file has performance notes near the bottom. **
+**At the top of final file READ FOR PERFORMANCE NOTES!!! Two-thread file has performance notes near the bottom.**
